@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_products" android:icon="@android:drawable/ic_menu_agenda" android:title="Món" />
+    <item android:id="@+id/nav_categories" android:icon="@android:drawable/ic_menu_sort_by_size" android:title="Danh mục" />
+    <item android:id="@+id/nav_tables" android:icon="@android:drawable/ic_menu_view" android:title="Bàn" />
+    <item android:id="@+id/nav_staff" android:icon="@android:drawable/ic_menu_myplaces" android:title="Nhân viên" />
+    <item android:id="@+id/nav_revenue" android:icon="@android:drawable/ic_menu_today" android:title="Doanh thu" />
+</menu>
